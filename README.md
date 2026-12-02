@@ -55,7 +55,7 @@
 | 5.3 基于偏好优化的约束处理方法 | [AAAI2026](https://ojs.aaai.org/index.php/AAAI/article/view/41017) | [UCPO](https://github.com/Birdie-Go/UCPO) |  |
 | **第六章: 迈向学习优化基础模型** |  |  |[FM4OR](https://github.com/OLLab-SYSU/FM4OR)|
 | 6.1 知识共享的专家组合方法 |[ICLR2026](https://openreview.net/forum?id=lHBs9mbgwp) | [CoEKS](https://github.com/yuzikang0/CoEKS) |  |
-| 6.2 端到端学习优化基础模型 | [NeurIPS2025](https://openreview.net/forum?id=qr5uMEs6iR) | [LLMCoSolver](https://github.com/Summer142857/LLMCoSolver) |  |
+| 6.2 端到端学习优化基础模型 | [NeurIPS2025](https://openreview.net/forum?id=qr5uMEs6iR) | [LLMCoSolver](https://github.com/Summer142857/LLMCoSolver) | [AAAI2027]() |
 | 6.3 总结和展望 |  |  |  |
 
 ## 🎓 作者列表
